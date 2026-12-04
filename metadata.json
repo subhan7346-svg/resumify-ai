@@ -1,0 +1,6 @@
+{
+  "name": "Resumify AI",
+  "description": "Smart AI-powered resume builder, ATS analyzer, cover letter generator, job finder, interview prep, and career tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
